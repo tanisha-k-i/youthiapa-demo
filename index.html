@@ -40,7 +40,7 @@
         </ul>
       </nav>
       <div class="actions">
-        <a href="#">Wishlist</a>
+        <a href="wishlist.html">Wishlist <span data-wl-count></span></a>
         <a href="#">Account</a>
         <button class="cart-btn" type="button">Bag <span id="cart-count">(0)</span></button>
       </div>
@@ -337,5 +337,6 @@
     }
     document.querySelector('.cart-btn').addEventListener('click', () => showToast('Your bag is empty - shop the drop'));
   </script>
+  <script src="assets/wishlist.js"></script>
 </body>
 </html>

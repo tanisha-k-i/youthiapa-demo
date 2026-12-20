@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Wishlist - Youthiapa</title>
+  <meta name="description" content="Your saved Youthiapa and Raised Right products in one place.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="announce">Free shipping on all orders above <strong>₹999</strong> &nbsp;·&nbsp; COD available &nbsp;·&nbsp; Birthday week: extra 10% off with <strong>HBDYOUTHIAPA</strong></div>
+
+  <header>
+    <div class="header-in">
+      <a class="logo" href="index.html"><img src="https://youthiapa.com/cdn/shop/files/Logo_430x_2cbbc556-17f8-4298-977c-8fb9c9754d18.png?v=1747313802&width=200" alt="Youthiapa logo" width="140" height="48"></a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html#bb-merch">BB Merchandise</a></li>
+          <li><a href="index.html#shop">Raised Right</a></li>
+          <li><a href="index.html#shop">Collections</a></li>
+          <li><a href="index.html#story">Our Story</a></li>
+        </ul>
+      </nav>
+      <div class="actions">
+        <a href="wishlist.html">Wishlist <span data-wl-count></span></a>
+        <a href="#">Account</a>
+        <button class="cart-btn" type="button">Bag <span id="cart-count">(0)</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="page-head">
+      <h1>My Wishlist</h1>
+    </div>
+
+    <div class="wl-empty" id="wl-empty" style="display:none;">
+      <h2>Nothing saved yet</h2>
+      <p>Tap the ♡ on any product to save it here.</p>
+      <a class="btn" href="index.html#shop">Shop the drop</a>
+    </div>
+
+    <div class="grid" id="wishlist-grid" style="padding-bottom:64px;"></div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-note" style="border-top:1px solid var(--line);padding-top:20px;">
+        <span>© 2026 Youthiapa. All rights reserved.</span>
+        <span>Concept demo - not the live store.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/wishlist.js"></script>
+</body>
+</html>

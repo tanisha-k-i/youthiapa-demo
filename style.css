@@ -216,6 +216,33 @@ footer a:hover { text-decoration: underline; }
 }
 .toast.show { transform: translate(-50%, 0); }
 
+/* wishlist */
+.media { position: relative; }
+.media .heart {
+  position: absolute; top: 10px; right: 10px; z-index: 2;
+  width: 34px; height: 34px; border-radius: 50%;
+  background: rgba(255, 255, 255, .92); border: 1px solid var(--line);
+  display: grid; place-items: center; font-size: 16px; line-height: 1;
+  color: var(--ink); transition: transform .15s ease;
+}
+.media .heart:hover { transform: scale(1.08); }
+.media .heart.active { background: var(--ink); color: var(--accent); }
+.wish-btn {
+  width: 100%; background: #fff; border: 1px solid var(--line); border-radius: 10px;
+  height: 46px; font-weight: 600; font-size: 14px; margin-bottom: 18px;
+}
+.wish-btn.active { background: var(--ink); color: var(--paper); }
+.remove {
+  margin-top: 8px; background: none; border: 0; padding: 0;
+  text-decoration: underline; text-underline-offset: 3px;
+  font-size: 13px; color: var(--muted);
+}
+.wl-empty { padding: 70px 0 110px; text-align: center; }
+.wl-empty h2 { font-family: "Archivo Black", sans-serif; margin-bottom: 8px; }
+.wl-empty p { color: var(--muted); margin-bottom: 22px; }
+.page-head { padding: 40px 0 26px; }
+.page-head h1 { font-family: "Archivo Black", sans-serif; font-size: clamp(28px, 4vw, 44px); letter-spacing: -1px; }
+
 /* ---------- product page ---------- */
 .crumbs { padding: 22px 0 8px; font-size: 13px; color: var(--muted); }
 .crumbs a:hover { text-decoration: underline; }
